@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khu Du Lịch Sinh Thái</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="hd">
+            <h1 >🌿 DU LỊCH SINH THÁI</h1>
+            <nav>
+                <a href="#trangChu">Trang chủ</a>
+                <a href="#tour">Tour</a>
+                <a href="#bangGia">Bảng giá</a>
+                <a href="#datTour">Đặt tour</a>
+            </nav>
+        </div>
+    </header>
+    <div class="banner" id="trangChu">
+        <img src="./IMG/banner.jpg" alt="">
+        <div class="bn-text">
+            <h2 class="gi">Khám phá thiên nhiên - Trải nghiệm xanh</h2>
+            <p class="mg">Hành trình thư giãn & bảo vệ môi trường</p>
+        </div>
+    </div>
+    <div class="phan">
+        <h2>📘 Giới thiệu</h2>
+        <p>
+            Khu du lịch sinh thái mang đến không gian thiên nhiên trong lành,
+            phù hợp cho nghỉ dưỡng, dã ngoại và trải nghiệm cuộc sống xanh.
+        </p>
+    </div>
+<div class="phan" id="tour">
+        <h2>🏕️ Các tour nổi bật</h2>
+        <div class="danhSachTour">
+            <div class="tour">
+                <span class="main">HOT</span>
+                <img src="./IMG/first tour.jpg">
+                <p><strong>Rừng nguyên sinh</strong></p>
+                <p>2 ngày 1 đêm</p>
+            </div>
+
+            <div class="tour">
+                <img src="./IMG/second tour.jpg">
+                <p><strong>Suối &amp; thác nước</strong></p>
+                <p>1 ngày</p>
+            </div>
+
+            <div class="tour">
+                <span class="main">NEW</span>
+                <img src="./IMG/third tour.jpg">
+                <p><strong>Cắm trại sinh thái</strong></p>
+                <p>3 ngày 2 đêm</p>
+            </div>
+
+            <div class="tour">
+                <img src="./IMG/forth tour.jpg">
+                <p><strong>Vườn trái cây</strong></p>
+                <p>Trong ngày</p>
+            </div>
+        </div>
+    </div>
+    <div class="phan" id="bangGia">
+        <h2>💰 Bảng giá tour</h2>
+        <table>
+            <tbody><tr>
+                <th>Tên tour</th>
+                <th>Thời gian</th>
+                <th>Giá</th>
+            </tr>
+            <tr>
+                <td>Rừng nguyên sinh</td>
+                <td>2N1Đ</td>
+                <td>1.200.000đ</td>
+            </tr>
+            <tr>
+                <td>Cắm trại sinh thái</td>
+                <td>3N2Đ</td>
+                <td>1.800.000đ</td>
+            </tr>
+        </tbody></table>
+    </div>
+<div class="phan" id="datTour">
+    <form action="" method="post">
+        <h2>📝 Đăt tour</h2>
+        <div class="cach">
+            <label for="name"></label>
+            <input class="full" type="text" name="name" id="name" placeholder="Họ và Tên">
+        </div>
+        <div>
+            <label for="number"></label>
+            <input class="full" type="tel" name="number" id="number" placeholder="Số điện thoại">
+        </div>
+        <div>
+            <label for="tour"></label>
+            <input class="full" type="text" name="tour" id="tour" placeholder="Tên tour">
+        </div>
+        <button type="submit">Gửi đăng ký</button>
+    </form>
+</div>
+<footer>
+    <p> © 2026 Khu Du Lịch Sinh Thái</p>
+</footer>
+
+
+</body>
+</html>
